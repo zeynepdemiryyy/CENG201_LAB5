@@ -1,0 +1,18 @@
+# Java compiled files
+*.class
+
+# IDE files
+.idea/
+.vscode/
+*.iml
+.project
+.classpath
+.settings/
+
+# Build output
+out/
+bin/
+
+# OS files
+.DS_Store
+Thumbs.db
