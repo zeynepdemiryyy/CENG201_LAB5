@@ -2,7 +2,7 @@
 
 ## Student Information
 
-- **Name:** SAFİYE ZEYNEP DEMİRYÜLEK
+- **Name:** ZEYNEP DEMİRYÜLEK
 - **Student ID:** 240440010
 - **Date:** 16/11/2026
 
